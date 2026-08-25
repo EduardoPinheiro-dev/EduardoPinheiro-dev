@@ -1,6 +1,4 @@
-<div align="center">
-    <img src="(https://lens.usercontent.google.com/image?vsrid=CKGX4a_06p_bxAEQAhgBIiQ5N2UyZjFhZS02NWQzLTQ0N2ItOTRiOS1kYTYzOTkzNzgyYzQygAEiAmNnKAdCcgoubGZlLWR1bW15OjY1NjYyOWNmLTQ5OGYtNDNmOS05NzRhLWQ0ZmFkNzU0N2Y1ORJACj4vYm5zL2NnL2JvcmcvY2cvYm5zL2xlbnMtZnJvbnRlbmQtYXBpL3Byb2QubGVucy1mcm9udGVuZC1hcGkvMFoECgJjZzjK_NqEnK2WAw&gsessionid=k_jz3aQMbQVr3NpIYGwnF2BsZ_8PgQm1jAx4FpuPGIx6N1x2yywfBw)" width="150">
-</div> # 👋 Olá, eu sou Eduardo Pinheiro
+<img src="./assets/perfil.png" width="150"> # 👋 Olá, eu sou Eduardo Pinheiro
 
 ### 🎓 Estudante de Ciência da Computação
 
